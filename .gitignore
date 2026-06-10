@@ -5,3 +5,4 @@ coverage/
 .DS_Store
 server/data.sqlite
 *.log
+.angular/
